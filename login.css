@@ -1,0 +1,248 @@
+ * {
+    margin: 0;
+    padding: 0;
+} 
+
+body {
+    height: 80%;
+    width: 100%;
+    background-image: url(tree1.jpg);
+    background-size: cover;
+    display: inline; 
+}
+
+#between {
+    display: flex;
+    justify-content: space-around;
+} 
+
+#nav {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+}
+
+h2{
+    color: orangered;
+    margin-left: 30px;
+    font-size: 37px;
+    margin-right: 70px;
+}
+
+.navbar {
+    height: 50px;
+    width: 100px;
+    font-size: 18px;
+    text-decoration: none;
+    margin-left: 60px;
+    margin-top: 40px;
+    justify-content: flex-end;
+}
+
+.navbar  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: orangered;
+}
+
+ #about {
+    margin-top: 200px;
+    margin-left: -80px;
+    display: inline; 
+}  
+
+.search {
+    margin-left: 75%;
+    margin-top: -22px;
+}
+
+ .srch {
+    height: 35px;
+    width: 200px;
+    border: 1px solid orangered;
+    color: white;
+    background: transparent;
+    border-radius: 5px;
+    font-size: 15px;
+    padding-left: 7px;
+    margin-left: 40px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+} 
+
+.btn {
+    height: 36px;
+    width: 70px;
+    border-radius: 5px;
+    color: white;
+    background-color: orangered;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.btn:focus {
+    outline: none;
+}
+
+.srch:focus {
+    outline: none;
+}
+
+
+#web {
+    color: white;
+    display: inline;
+    font-size: 70px;
+
+}
+
+#dev {
+    color: orangered;
+    display: inline;
+    font-size: 70px;
+}
+
+#subject {
+    color: white;
+    display: inline;
+    font-size: 70px;
+}
+ 
+
+pre{
+    font-size: 15px;
+    color: white;
+    display: inline;
+}
+
+.click {
+    height: 40px;
+    width: 130px;
+    border-radius: 15%;
+    background-color: orangered;
+}
+
+.click:hover{
+    background-color: brown;
+}
+
+.signup {
+    height: 450px;
+    width: 300px;
+    border-radius: 10%;
+    margin-left: 20%;
+    margin-right: 80px;
+    margin-top: 170px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+h3 {
+    /* height: 40px; */
+    width: 230px;
+    border: 2px solid orangered;
+    color: orangered;
+    border-radius: 10px;
+    background-color: white;
+    font-family: sans-serif;
+    font-size: 22px;
+    text-align: center;
+    margin: 15px;
+    padding: 8px;
+}
+
+.input {
+    width: 230px;
+    height: 35px;
+    color: white;
+    background: transparent;
+    font-size: 15px;
+    border: 1px solid orangered;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    margin-left: 30px;
+}
+
+::placeholder {
+    color: white;
+}
+
+.login {
+     width: 230px;
+    border: 2px solid orangered;
+    border-radius: 10px;
+    background-color: orangered;
+    font-family: sans-serif;
+    font-size: 22px;
+    text-align: center;
+    margin: 15px;
+    padding: 8px;
+    transform: 0.4s ease;
+}
+
+.login:hover {
+    background-color: white;
+}
+
+.login a{
+    text-decoration: none;
+    color: black;
+}
+
+.link{
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.link a {
+    color: orangered;
+    text-decoration: none;
+}
+
+.snu{
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+    margin-left: 95px;
+}
+
+.liw {
+    text-align: center;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.apps a {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+}
+
+.apps ion-icon {
+    color: white;
+    padding-left: 18px;
+    padding-bottom: 10px;
+    margin-left: 5PX;
+}
+
+.apps ion-icon:hover {
+    color: orangered;
+}
+
+
+
+
+
+
+
+

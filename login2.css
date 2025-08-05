@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman';
+}
+
+body {
+    background-image: url(1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.box {
+    height: 600px;
+    width: 1050px;
+    background:transparent;
+    background-color: rgba(22, 22, 22, 0.678);
+    box-shadow: 3px 3px 10px white;
+     margin-top: 50px;
+   /* margin-left: 300px; */
+    border-radius: 15px;
+}
+
+.navbar {
+    height: 80px;
+    width: 650px;
+    background-color: orangered;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+}
+
+
+.navbar a i {
+    color: white;
+    font-size: 30px;
+    margin-top: 21px;
+    margin-left: 25px;
+}
+
+.navbar a i:hover{
+    color: black;
+}
+
+.navbar ul li {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 25px;
+    margin-top: 21px;
+    margin-left: 50px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    color: black;
+}
+
+
+.search input {
+    width: 250px;
+    height: 40px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid white; 
+    background: transparent;
+    float: right;
+    margin: -34px 100px;
+    color: white;
+    font: 20px;
+    display: block;
+   }
+
+   .search input:hover {
+    border-color: orangered; 
+   }
+
+   ::placeholder {
+    color: white;
+    font-size: 15px;
+    letter-spacing: 2px;
+   }
+ 
+    .srch {
+    float: right;
+    margin-right: 100px;
+    margin-top: -18px;
+    color: white;
+    font-size: 20px;
+   }  
+
+   .icons {
+    height: 250px;
+    width: 100px;
+    background-color: orangered;
+    float: right;
+    margin-right: -120px;
+    margin-top: 270px;
+    padding-top: 1.5px;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 20px;
+   }
+
+   .icons a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+    padding-left: 5px;
+    font-size: 40px;
+   }
+
+   .icons a:hover {
+    color: black;
+   }
+
+    .log-in {
+    height: 400px;
+    width: 300px;
+    margin-top: 70px;
+    margin-left: 30px;
+    border: 4px solid orangered;
+    border-radius: 10px;
+    background: transparent;
+   }  
+
+   .log-in:hover {
+    border: 4px solid white;
+   }
+
+   h1 {
+    color: orangered;
+    font-family: 'Lucida Sans';
+    text-align: center;
+    margin-top: 15px;
+    font-size: 40px;
+   }
+
+   .contact {
+    padding-left: 10px;
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    margin-top: 30px;
+   }
+
+   .log-in input {
+    height: 20px;
+    width: 230px;
+    margin-left: 10px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid white;
+    background: transparent;
+    color: white;
+   }
+
+
+   .FP{
+    padding-top: 15px;
+    padding-left: 10px;
+    font-size: 18px;
+    color: red;
+   }
+
+   .FP:hover {
+    color: white;
+   }
+
+
+   .btn {
+    height: 35px;
+    width: 100px;
+    border-radius: 5PX;
+    font-size: 25px;
+    margin-left: 120px;
+    margin-bottom: 15px;
+    text-align: center;
+    padding-top: 15px;
+    background-color: white;
+    color: black;
+   }
+
+   .log {
+    display: flex;
+    justify-content: space-around;
+   }
+
+   .page {
+    height: 400px;
+    width: 600px;
+    border: 4px solid orangered;
+    border-radius: 10px;
+    margin-top: 70px;
+    margin-left: 60px;
+   }
+
+   .lorem {
+    color: white;
+    margin-top: 15px;
+    font-size: 17px;
+    padding-left: 15px;
+    padding-right: 15px;
+    letter-spacing: 3px;
+   }
+
+   .flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+   }
+
+   .like {
+    height: 35px;
+    width: 120px;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    margin-top: 60px;
+    margin-left: 15px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 25px;
+   }
+
+   .learn {
+    height: 35px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    margin-top: 60px;
+    margin-left: 30px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 25px;
+   }
+
+   .follow {
+    height: 35px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    margin-top: 60px;
+    margin-left: 40px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 25px;
+   }
